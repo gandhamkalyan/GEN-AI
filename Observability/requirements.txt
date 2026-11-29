@@ -1,0 +1,16 @@
+langchain
+langchain-text-splitters
+langchain-community
+langchain-groq
+langchain-google-genai
+langchain-huggingface
+python-dotenv
+logfire[httpx]
+google-genai
+langgraph
+faiss-cpu
+sentence-transformers
+langchain-tavily
+streamlit
+ipykernel
+langchain-openai
